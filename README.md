@@ -9,3 +9,9 @@
 - [官報画像と検証用ハッシュ](docs/sources/checksums.json)
 
 制定後の改正は収録対象外。全字体の照合と官報正誤の調査は未了。
+
+## 検証
+
+PR、正本ブランチ（master・main）へのpush、手動実行で[共通CI](.github/workflows/validate.yml)を起動する。版パッケージ・履歴・再構築報告に加え、旧masterの凍結コミット以降の変更を検査する。検査結果は各Actions実行の成果物 `law-validation` から取得できる。
+
+共通CIを更新するときは、呼び出すワークフローの入力と変更履歴を確認し、`uses` と `validator-ref` を同じ40桁のコミットSHAに更新する。

@@ -1,0 +1,18 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  law:
+    uses: law-of-japan/loj-validator/.github/workflows/validate-law.yml@f8a0e550cae2fa7556ee880f3b4c1eea7e130d8c
+    with:
+      validator-ref: f8a0e550cae2fa7556ee880f3b4c1eea7e130d8c
+      # Validate every canonical commit, including on manual runs and initial pushes.
+      change-base: 3fcc2b5caf59801f6e64e0355f3c038f5e3989ef
+      legacy-boundary: 3fcc2b5caf59801f6e64e0355f3c038f5e3989ef

@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha2
+law:
+  id: 19500502-law-131
+  title: 電波法
+  type: act
+  number: 法律第百三十一号
+  promulgatedAt: '1950-05-02'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original

@@ -1,0 +1,63 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 19500502-law-131
+  label: 昭和二十五年法律第百三十一号
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 官報 昭和25年5月2日 号外第39号 電波法
+  uri: https://dl.ndl.go.jp/pid/2963535/1/8
+  fixed: docs/sources/checksums.json に第8～12コマの原画像とIIIFマニフェストのSHA-256を記録
+  glyphPreservation: preserved
+- id: jahis
+  kind: other
+  title: 名古屋大学 法令データベース 電波法 制定時本文
+  uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/325a0131
+  glyphPreservation: unknown
+- id: shugiin
+  kind: other
+  title: 衆議院 制定法律 法律第百三十一号（昭二五・五・二）
+  uri: https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm
+  glyphPreservation: normalized
+relations: []
+revisions:
+- id: 6w3k9q2p
+  label: 制定
+  origin: enactment
+  effective:
+    state: derived
+    rule: 公布の日から起算して三十日を経過した日
+    base:
+      state: date
+      value: '1950-05-02'
+      raw: 昭和二十五年五月二日
+      precision: day
+      evidence:
+      - source: kanpo
+        locator: 1頁 公布文
+      verification:
+        state: confirmed
+    calc: {op: afterElapsed, unit: day, count: 30}
+    value: '1950-06-01'
+    raw: この法律は、公布の日から起算して三十日を経過した日から施行する。
+    evidence:
+    - source: kanpo
+      locator: 8頁 附則第1項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外第39号1～8頁（8～12コマ）。電波法の題名、目次、本則、附則。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 公布後の官報正誤欄の通覧は未実施。
+  status: active
+coverage:
+  state: unconfirmed
+  knownGaps:
+  - text: 制定後の改正は今回の収録対象外。

@@ -1,0 +1,46 @@
+schemaVersion: loj-rebuild/v1alpha1
+record: {id: 19500502-law-131}
+legacy:
+  repository: https://github.com/law-of-japan/19500502-law-131
+  frozenAt: 3fcc2b5caf59801f6e64e0355f3c038f5e3989ef
+sourceChecks:
+- source: kanpo
+  glyphPreservation: preserved
+  evidence: [{source: kanpo, locator: 号外第39号1～8頁}]
+  note: 官報画像で公布文、章構成、表の配置、附則・次法との境界を確認。全字の逐字照合および公布後の正誤調査は未了。
+- source: jahis
+  glyphPreservation: unknown
+  evidence: [{source: jahis, locator: 電波法の制定時本文・表}]
+  note: 本則・附則の転記の下書きとして使用。正規化表示を使わず、第一條などの表記を保持した。すべての字体の保持は未確認。
+- source: shugiin
+  glyphPreservation: normalized
+  evidence: [{source: shugiin, locator: 第一条および附則}]
+  note: 制定時の条・項の範囲を確認。官報の「條」に対して「条」と表記される。
+mappings:
+- commit: 3fcc2b5caf59801f6e64e0355f3c038f5e3989ef
+  revisions: []
+  verification: {state: confirmed, reason: READMEだけを含む旧masterの初期コミット。}
+- commit: 61b1605832b7f0801340bb274c2bdce58cbb05b9
+  revisions: []
+  verification: {state: confirmed, reason: READMEの変更。}
+- commit: c455f6e8c796136dc00267fdb5102464458ff239
+  revisions: []
+  verification: {state: confirmed, reason: 第1～9章と附則の空ファイルを追加。}
+- commit: f9c9ff0ded853c4d1faf82de9e934104aff424cb
+  revisions: [6w3k9q2p]
+  verification: {state: unverified, reason: 旧ブランチの第一章を変更。全字の一致は未確認。}
+differences:
+- revision: 6w3k9q2p
+  class: glyph
+  count: 1
+  examples: [第一條（旧本文の第一条）]
+  legacy: {commit: f9c9ff0ded853c4d1faf82de9e934104aff424cb, path: chapter1.md}
+  evidence: [{source: kanpo, locator: 1頁 第一條の条名}]
+  verification: {state: unverified, reason: 第一條の条名一か所を比較した件数。全文の差分件数は未確定。}
+- revision: 6w3k9q2p
+  class: omission
+  node: 19500502-law-131/supplement/original/paragraph/15
+  legacy: {commit: f9c9ff0ded853c4d1faf82de9e934104aff424cb, path: supplementary_provision.md}
+  evidence: [{source: kanpo, locator: 8頁 附則第15項}]
+  verification: {state: confirmed, reason: 旧附則ファイルは空。}
+pending: []

@@ -1,0 +1,17 @@
+schemaVersion: loj-glyphs/v1alpha1
+revision: 6w3k9q2p
+notes:
+- id: g1
+  node: 19500502-law-131/supplement/original/paragraph/7
+  offset: 17
+  recorded: も
+  kind: illegible
+  basis: otherSource
+  evidence:
+  - source: kanpo
+    locator: 12コマ 8頁 右頁4段目 附則第7項「免許を受けたものとみなされた者」の「も」。原本汚損で字が潰れている（国立国会図書館の書誌の注記「12コマ目右頁4段目　原本汚損により1文字非可読」）
+  - source: goshomei
+    locator: 38画像 附則第7項「前二項の規定により免許を受けたものとみなされた者」
+  verification:
+    state: unverified
+    reason: 官報の複製で読めないことは国立国会図書館の書誌の注記と画像で確かめた。御署名原本では「も」と読める。同じ号の官報の別の複製では確かめていない。

@@ -19,6 +19,11 @@ sources:
   title: 衆議院 制定法律 法律第百三十一号（昭二五・五・二）
   uri: https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm
   glyphPreservation: normalized
+- id: goshomei
+  kind: other
+  title: 電波法・御署名原本・昭和二十五年・法律第一三一号（国立公文書館）
+  uri: https://www.digital.archives.go.jp/file/679327
+  glyphPreservation: preserved
 relations: []
 revisions:
 - id: 6w3k9q2p
@@ -52,7 +57,10 @@ revisions:
     sources:
     - source: kanpo
       locator: 号外第39号1～8頁（8～12コマ）。電波法の題名、目次、本則、附則。
+    - source: goshomei
+      locator: 38画像 附則第7項（官報画像の汚損の箇所の確認）
     glyphCheck: unverified
+    glyphNotes: versions/6w3k9q2p/glyphs.yaml
     correctionsSurveyed:
       state: unsurveyed
       reason: 公布後の官報正誤欄の通覧は未実施。

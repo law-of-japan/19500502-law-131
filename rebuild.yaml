@@ -7,7 +7,7 @@ sourceChecks:
 - source: kanpo
   glyphPreservation: preserved
   evidence: [{source: kanpo, locator: 号外第39号1～8頁}]
-  note: 官報画像で公布文、章構成、表の配置、附則・次法との境界を確認。全字の逐字照合および公布後の正誤調査は未了。
+  note: 官報画像で公布文、章構成、表の配置、附則・次法との境界を確認。12コマ右頁4段目（8頁 附則第7項）は原本汚損で1字読めず（国立国会図書館の書誌の注記）、御署名原本で確認した。全字の逐字照合および公布後の正誤調査は未了。
 - source: jahis
   glyphPreservation: unknown
   evidence: [{source: jahis, locator: 電波法の制定時本文・表}]
@@ -16,6 +16,10 @@ sourceChecks:
   glyphPreservation: normalized
   evidence: [{source: shugiin, locator: 第一条および附則}]
   note: 制定時の条・項の範囲を確認。官報の「條」に対して「条」と表記される。
+- source: goshomei
+  glyphPreservation: preserved
+  evidence: [{source: goshomei, locator: 38画像 附則第7項}]
+  note: '官報画像の汚損で読めない附則第7項の1字の確認にだけ使用。「免許を受けたものとみなされた者」と読める（字体注記のillegible・basis: otherSource）。'
 mappings:
 - commit: 3fcc2b5caf59801f6e64e0355f3c038f5e3989ef
   revisions: []
